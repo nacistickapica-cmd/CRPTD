@@ -1,0 +1,111 @@
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/jensonhirst/Orion/main/source')))()
+local Window = OrionLib:MakeWindow({Name = "CRPTD HUB v1.1", HidePremium = false, SaveConfig = true, ConfigFolder = "CRPTD HUB v1.1"})
+
+local Tab = Window:MakeTab({
+    Name = "GENESIS FE",
+    Icon = "rbxassetid://4483345998",
+    PremiumOnly = false
+})
+
+Tab:AddButton({
+    Name = "GENESIS LOADER",
+    Callback = function()
+              loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Genesis-Loader-17346"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "LCV4",
+    Callback = function()
+              loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Lightning%20Cannon"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "SIN DRAGON",
+    Callback = function()
+              loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Sin%20Dragon"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "NEPTUNIAN V",
+    Callback = function()
+              loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Neptunian%20V"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "PUPPET MASTER",
+    Callback = function()
+              loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Puppet%20Master"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "GCBC",
+    Callback = function()
+              loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Good%20Cop%20Bad%20Cop"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "MINIGUN",
+    Callback = function()
+              loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Minigun"))()
+      end    
+})
+
+local Tab = Window:MakeTab({
+    Name = "UNIVERSAL",
+    Icon = "rbxassetid://4483345998",
+    PremiumOnly = false
+})
+
+Tab:AddButton({
+    Name = "FLY GUI",
+    Callback = function()
+              loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Fly-gui-v3-43427"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "DANCEZZ",
+    Callback = function()
+              loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Epik-R6-Dancezz-42246"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "SPY GUI",
+    Callback = function()
+              loadstring(game:HttpGet("https://pastebin.com/raw/uPGrjsd6"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "CUSTOM KEYBOARD",
+    Callback = function()
+              loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Custom-Keyboard-Gui-7916"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "INVISIBLE GUI",
+    Callback = function()
+              loadstring(game:HttpGet("https://pastebin.com/raw/vP6CrQJj"))()
+      end    
+})
+
+Tab:AddButton({
+    Name = "YOUTUBE PLAYER",
+    Callback = function()
+              loadstring(game:HttpGet('https://raw.githubusercontent.com/Dan41/Roblox-Scripts/refs/heads/main/Youtube%20Play/1%20YoutubePlay.lua', true))()
+      end    
+})
+
+local Tab = Window:MakeTab({
+    Name = "SPECIFIC GAME SCRIPTS",
+    Icon = "rbxassetid://4483345998",
+    PremiumOnly = false
+})
